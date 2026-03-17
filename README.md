@@ -119,10 +119,6 @@ Deterministic trajectory-drift micro-run. The contradiction phase begins at `t=1
 
 `outputs/trace.csv` records each timestep with the scripted input, tier states, intermediate update vector, and the three metrics. `outputs/drift_plot.png` shows all three metrics on one shared timeline so the contradiction phase is easy to inspect and cite.
 
-## Paper
-
-Include the short paper PDF in the repository alongside this demo so readers can move directly from the deterministic artifact to the written claim.
-
 ## License
 
 This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International license. See `LICENSE` and the official Creative Commons legal code:
