@@ -109,7 +109,9 @@ In the current run:
 - Recovery has its own signature rather than being only the absence of error.
 - All three signals are computed from existing state.
 
-## Figure caption
+## Figure
+
+![Deterministic trajectory drift plot](outputs/drift_plot.png)
 
 Deterministic trajectory-drift micro-run. The contradiction phase begins at `t=10`, producing an immediate rise in update strength and a sharp drop in trajectory continuity. Misalignment between intermediate and structural memory peaks at `t=12`, followed by the strongest directional break at `t=13`, where the update path reverses. Later steps show re-alignment and partial recovery.
 
